@@ -1,0 +1,1 @@
+"""Accounting agent application package."""
